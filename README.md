@@ -2,7 +2,7 @@
 
 # Dimas Bagus Setya Putra
 
-<a href="https://dimasbagussp.vercel.app">
+<a href="https://dimasbagussp.site">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00DAF3&center=true&vCenter=true&width=620&lines=AI+%26+Machine+Learning+Engineer;Full+Stack+Developer;RAG+%26+Computer+Vision+Specialist;L1+System+Engineer" alt="Typing SVG" />
 </a>
 
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dimasbagussp.vercel.app">
+  <a href="https://dimasbagussp.site">
     <img src="https://img.shields.io/badge/Portfolio-00DAF3?style=for-the-badge&logo=vercel&logoColor=000000" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/dimasbagussp/">
@@ -158,5 +158,5 @@
 ---
 
 <div align="center">
-  <sub>Explore full interactive showcase at <a href="https://dimasbagussp.vercel.app"><b>dimasbagussp.vercel.app</b></a></sub>
+  <sub>Explore full interactive showcase at <a href="https://dimasbagussp.site"><b>dimasbagussp.vercel.app</b></a></sub>
 </div>
